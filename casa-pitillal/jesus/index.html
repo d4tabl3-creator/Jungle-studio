@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Pitillal · Furnished house for monthly stays · Puerto Vallarta</title>
+<meta name="description" content="Furnished 2-bedroom, 2-bath house in El Pitillal, Puerto Vallarta. Monthly stays, garden maintenance included, optional home services.">
+<meta property="og:title" content="Casa Pitillal · Puerto Vallarta">
+<meta property="og:description" content="Furnished 2-bedroom house for monthly stays. Gardens cared for, optional home services.">
+<meta property="og:image" content="../fotos/14-jardin-palmera.jpg">
+<style>
+@font-face{font-family:Fraunces;font-weight:300;font-style:normal;font-display:swap;src:url(../fonts/fraunces-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-weight:300;font-style:italic;font-display:swap;src:url(../fonts/fraunces-latin-300-italic.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/fraunces-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Karla;font-weight:400;font-display:swap;src:url(../fonts/karla-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Karla;font-weight:500;font-display:swap;src:url(../fonts/karla-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Karla;font-weight:700;font-display:swap;src:url(../fonts/karla-latin-700-normal.woff2) format("woff2")}
+:root{--cal:#F7F3EA;--cal2:#EFE8D8;--amarillo:#E2B93B;--palma:#2E5A45;--palma2:#1E3D2F;--barro:#9A5634;--tinta:#1F2622;--gris:#5E665F}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Karla',system-ui,sans-serif;background:var(--cal);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:300;line-height:1.1}
+img{display:block;max-width:100%}
+a{color:inherit}
+body:not(.es) [data-es]{display:none!important}
+body.es [data-en]{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+/* Lang toggle */
+.lang{position:fixed;top:14px;right:14px;z-index:20;display:flex;background:rgba(247,243,234,.92);border-radius:40px;padding:4px;box-shadow:0 4px 18px rgba(0,0,0,.15)}
+.lang button{border:0;background:none;font:700 12px 'Karla';letter-spacing:.08em;padding:7px 12px;border-radius:30px;cursor:pointer;color:var(--gris)}
+.lang button.on{background:var(--palma);color:#fff}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;color:#fff}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,30,25,.15) 0%,rgba(20,30,25,.25) 45%,rgba(20,30,25,.82) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 22px 64px;max-width:1080px;margin:0 auto;width:100%}
+.tag{display:inline-block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;border:1px solid rgba(255,255,255,.6);padding:6px 14px;border-radius:30px;margin-bottom:22px}
+.hero h1{font-size:clamp(42px,9vw,92px)}
+.hero h1 em{font-style:italic;color:var(--amarillo)}
+.hero p.lead{font-size:clamp(17px,2.4vw,21px);max-width:560px;margin:18px 0 28px;opacity:.95}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:26px}
+.price strong{font-family:'Fraunces';font-weight:500;font-size:clamp(34px,6vw,50px)}
+.price span{font-size:15px;opacity:.9}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amarillo);color:var(--tinta);text-decoration:none;font-weight:700;padding:15px 26px;border-radius:50px;font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+
+/* Highlights */
+.facts{background:var(--palma2);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:rgba(255,255,255,.12)}
+.fact{background:var(--palma2);padding:26px 18px;text-align:center}
+.fact b{display:block;font-family:'Fraunces';font-weight:500;font-size:30px;color:var(--amarillo)}
+.fact small{font-size:14px;opacity:.88}
+@media(max-width:520px){.fact:last-child{grid-column:1/-1}}
+
+section{padding:84px 0}
+.kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--barro);font-weight:700;margin-bottom:12px}
+h2{font-size:clamp(32px,5vw,50px);margin-bottom:18px}
+.intro p{font-size:19px;max-width:720px;color:#33403A}
+
+/* Gallery */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:10px;margin-top:40px}
+.gal figure{overflow:hidden;border-radius:6px;cursor:zoom-in;position:relative;background:var(--cal2)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal .w{grid-column:span 4;grid-row:span 3}.gal .t{grid-column:span 2;grid-row:span 3}.gal .s{grid-column:span 2;grid-row:span 2}.gal .m{grid-column:span 3;grid-row:span 2}
+@media(max-width:720px){.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:130px}.gal .w{grid-column:span 2;grid-row:span 2}.gal .t,.gal .s,.gal .m{grid-column:span 1;grid-row:span 2}}
+.lb{position:fixed;inset:0;background:rgba(15,20,17,.94);z-index:30;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb img{max-height:90vh;max-width:94vw;border-radius:4px}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:38px;cursor:pointer;padding:10px 16px}
+.lb .x{top:10px;right:10px}.lb .p{left:6px;top:50%;transform:translateY(-50%)}.lb .n{right:6px;top:50%;transform:translateY(-50%)}
+
+/* Cards */
+.alt{background:var(--cal2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:36px}
+.card{background:var(--cal);border-radius:10px;padding:30px 26px;border-top:4px solid var(--palma)}
+.card.y{border-color:var(--amarillo)}.card.b{border-color:var(--barro)}
+.card h3{font-size:26px;margin-bottom:14px}
+.card ul{list-style:none}
+.card li{padding:7px 0 7px 26px;position:relative;border-bottom:1px solid rgba(0,0,0,.06);font-size:16px}
+.card li:last-child{border:0}
+.card li::before{content:"";position:absolute;left:2px;top:15px;width:10px;height:10px;border-radius:50%;background:var(--palma)}
+.card.y li::before{background:var(--amarillo)}.card.b li::before{background:var(--barro)}
+.note{font-size:14px;color:var(--gris);margin-top:14px}
+
+/* Services split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split img{border-radius:10px;width:100%;aspect-ratio:4/5;object-fit:cover}
+@media(max-width:800px){.split{grid-template-columns:1fr}}
+.svc{margin-top:24px;display:grid;gap:14px}
+.svc div{display:flex;gap:14px;align-items:flex-start}
+.svc i{flex:0 0 38px;height:38px;border-radius:50%;background:var(--palma);color:var(--amarillo);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:18px}
+.svc b{display:block}
+.svc span{color:var(--gris);font-size:15px}
+
+/* Terms */
+.terms{background:var(--palma);color:#fff}
+.terms .kicker{color:var(--amarillo)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:30px}
+.tgrid div{border-left:2px solid var(--amarillo);padding-left:16px}
+.tgrid b{display:block;font-family:'Fraunces';font-weight:500;font-size:22px;margin-bottom:4px}
+.tgrid span{opacity:.88;font-size:15px}
+
+/* CTA */
+.cta{position:relative;color:#fff;text-align:center;overflow:hidden}
+.cta video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta::after{content:"";position:absolute;inset:0;background:rgba(20,30,25,.62)}
+.cta .wrap{position:relative;z-index:2}
+.cta p{max-width:560px;margin:0 auto 30px;font-size:18px}
+.agent{margin-top:22px;font-size:15px;opacity:.9}
+footer{background:var(--tinta);color:rgba(255,255,255,.6);text-align:center;font-size:13px;padding:26px 20px}
+.float{position:fixed;right:16px;bottom:16px;z-index:15;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.float svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+<div class="lang"><button id="bEN" class="on" onclick="setLang('en')">EN</button><button id="bES" onclick="setLang('es')">ES</button></div>
+
+<header class="hero">
+  <img class="poster" src="../bucle-mar.jpg" alt="">
+  <video autoplay muted loop playsinline preload="auto" poster="../bucle-mar.jpg"><source src="../bucle-mar.mp4" type="video/mp4"></video>
+  <div class="in">
+    <span class="tag"><span data-en>Puerto Vallarta · El Pitillal</span><span data-es>Puerto Vallarta · El Pitillal</span></span>
+    <h1><span data-en>Live Vallarta<br>like <em>home</em></span><span data-es>Vive Vallarta<br>como en <em>casa</em></span></h1>
+    <p class="lead"><span data-en>A furnished house for monthly stays, with cared-for gardens and home services available on request.</span><span data-es>Una casa amueblada para estancias por mes, con jardines cuidados y servicios para el hogar disponibles bajo solicitud.</span></p>
+    <div class="price"><strong>$30,000 MXN</strong><span data-en>per month · 1-month minimum stay</span><span data-es>al mes · estancia mínima de 1 mes</span></div>
+    <a class="btn" href="https://wa.me/523222739164?text=Hi%21%20I%27m%20interested%20in%20the%20furnished%20house%20in%20El%20Pitillal%2C%20Puerto%20Vallarta%20%28Casa%20Pitillal%29.%20/%20%C2%A1Hola%21%20Me%20interesa%20la%20casa%20amueblada%20en%20El%20Pitillal." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.2 4.2 0 0 0 1.9.1 3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm8.4-18.2A11.8 11.8 0 0 0 1.6 17.8L0 24l6.3-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z"/></svg><span data-en>Ask for availability</span><span data-es>Consulta disponibilidad</span></a>
+  </div>
+</header>
+
+<div class="facts"><div class="wrap">
+  <div class="fact"><b>2</b><small data-en>Bedrooms</small><small data-es>Recámaras</small></div>
+  <div class="fact"><b>2</b><small data-en>Full bathrooms</small><small data-es>Baños completos</small></div>
+  <div class="fact"><b>A/C</b><small data-en>Bedrooms &amp; living-dining</small><small data-es>Recámaras y sala-comedor</small></div>
+  <div class="fact"><b>LG</b><small data-en>Washer &amp; dryer</small><small data-es>Lavadora y secadora</small></div>
+  <div class="fact"><b>✦</b><small data-en>Private gardens</small><small data-es>Jardines privados</small></div>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <p class="kicker" data-en>The house</p><p class="kicker" data-es>La casa</p>
+  <h2><span data-en>Bright, quiet and ready to live in</span><span data-es>Luminosa, tranquila y lista para habitar</span></h2>
+  <p data-en>Open-plan kitchen with granite counters and a gas cooktop, colonial arches, solid-wood furniture and built-in closets. Outside, a private garden path with palms, a shaded patio and a corner with rocking chairs — just minutes from the Hotel Zone North.</p>
+  <p data-es>Cocina abierta con cubierta de granito y parrilla de gas, arcos coloniales, muebles de madera y clósets empotrados. Afuera, un sendero de jardín privado con palmeras, un patio con sombra y un rincón con mecedoras, a pocos minutos de la Zona Hotelera Norte.</p>
+
+  <div class="gal" id="gal">
+    <figure class="w"><img loading="lazy" src="../fotos/01-concepto-abierto.jpg" alt="Open-plan kitchen, dining and living"></figure>
+    <figure class="t"><img loading="lazy" src="../fotos/02-cocina.jpg" alt="Kitchen"></figure>
+    <figure class="s"><img loading="lazy" src="../fotos/03-estufa.jpg" alt="Gas cooktop"></figure>
+    <figure class="s"><img loading="lazy" src="../fotos/06-comedor.jpg" alt="Dining"></figure>
+    <figure class="s"><img loading="lazy" src="../fotos/05-ventana-cocina.jpg" alt="Kitchen view"></figure>
+    <figure class="m"><img loading="lazy" src="../fotos/07-sala.jpg" alt="Living room"></figure>
+    <figure class="m"><img loading="lazy" src="../fotos/04-cocina-entrada.jpg" alt="Kitchen and entry"></figure>
+    <figure class="w"><img loading="lazy" src="../fotos/09-recamara.jpg" alt="Bedroom"></figure>
+    <figure class="t"><img loading="lazy" src="../fotos/12-bano-nogal.jpg" alt="Bathroom"></figure>
+    <figure class="m"><img loading="lazy" src="../fotos/10-closets.jpg" alt="Built-in closets"></figure>
+    <figure class="m"><img loading="lazy" src="../fotos/11-sillon-recamara.jpg" alt="Bedroom armchair"></figure>
+    <figure class="s"><img loading="lazy" src="../fotos/13-regadera.jpg" alt="Shower"></figure>
+    <figure class="s"><img loading="lazy" src="../fotos/08-entrada.jpg" alt="Entry"></figure>
+    <figure class="t"><img loading="lazy" src="../fotos/14-jardin-palmera.jpg" alt="Garden with palms"></figure>
+    <figure class="w"><img loading="lazy" src="../fotos/16-patio-arbol.jpg" alt="Patio"></figure>
+    <figure class="m"><img loading="lazy" src="../fotos/15-sendero.jpg" alt="Garden path"></figure>
+    <figure class="m"><img loading="lazy" src="../fotos/18-jardin-noche.jpg" alt="Garden at night"></figure>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <p class="kicker" data-en>What's in the rent</p><p class="kicker" data-es>Qué incluye la renta</p>
+  <h2><span data-en>Simple and clear</span><span data-es>Claro y sencillo</span></h2>
+  <div class="cards">
+    <div class="card">
+      <h3><span data-en>Included</span><span data-es>Incluido</span></h3>
+      <ul data-en><li>Fully furnished and equipped house</li><li>Regular garden and plant care</li><li>Cleaning of patios, driveway and entrances</li><li>Upkeep of all outdoor areas</li></ul>
+      <ul data-es><li>Casa amueblada y equipada</li><li>Cuidado periódico de jardín y plantas</li><li>Limpieza de patios, cochera y accesos</li><li>Conservación de todas las áreas exteriores</li></ul>
+    </div>
+    <div class="card b">
+      <h3><span data-en>Not included</span><span data-es>No incluido</span></h3>
+      <ul data-en><li>Electricity</li><li>Water</li><li>Gas</li><li>Internet and any other personal service</li></ul>
+      <ul data-es><li>Electricidad</li><li>Agua</li><li>Gas</li><li>Internet y cualquier otro servicio personal</li></ul>
+      <p class="note" data-en>Utilities are paid by the guest according to their own use.</p><p class="note" data-es>Los servicios los paga el huésped según su propio consumo.</p>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <p class="kicker" data-en>Optional, on request</p><p class="kicker" data-es>Opcional, bajo solicitud</p>
+    <h2><span data-en>Your stay, taken care of</span><span data-es>Tu estancia, resuelta</span></h2>
+    <p data-en>If you'd rather not deal with everyday chores, we can arrange trusted help for you. Each service is quoted separately, based on how often you need it.</p>
+    <p data-es>Si prefieres no ocuparte de las tareas diarias, coordinamos personal de confianza para ti. Cada servicio se cotiza por separado, según la frecuencia que necesites.</p>
+    <div class="svc">
+      <div><i>✧</i><p><b data-en>Housekeeping</b><b data-es>Limpieza del hogar</b><span data-en>Weekly, daily or by the hour.</span><span data-es>Semanal, diaria o por horas.</span></p></div>
+      <div><i>✧</i><p><b data-en>Home-cooked Mexican meals</b><b data-es>Comida casera mexicana</b><span data-en>Daily delivery, or a cook or chef at the house.</span><span data-es>Entrega diaria, o cocinera o chef en casa.</span></p></div>
+      <div><i>✧</i><p><b data-en>Errands &amp; shopping</b><b data-es>Mandados y compras</b><span data-en>Groceries, pick-ups, banking and everyday tasks.</span><span data-es>Súper, recoger o entregar, banco y pendientes diarios.</span></p></div>
+      <div><i>✧</i><p><b data-en>Companion assistance</b><b data-es>Acompañamiento</b><span data-en>Day-to-day support and company.</span><span data-es>Apoyo y compañía en el día a día.</span></p></div>
+    </div>
+  </div>
+  <img loading="lazy" src="../fotos/17-mecedoras.jpg" alt="">
+</div></section>
+
+<section class="terms"><div class="wrap">
+  <p class="kicker" data-en>Terms</p><p class="kicker" data-es>Condiciones</p>
+  <h2><span data-en>Rental terms</span><span data-es>Condiciones de renta</span></h2>
+  <div class="tgrid">
+    <div><b>$30,000 MXN</b><span data-en>Monthly rent · first month plus one month security deposit</span><span data-es>Renta mensual · primer mes más un mes de depósito en garantía</span></div>
+    <div><b data-en>1 month minimum</b><b data-es>Mínimo 1 mes</b><span data-en>Ideal for seasonal stays, November to March</span><span data-es>Ideal para temporada, de noviembre a marzo</span></div>
+    <div><b data-en>Ideal for adults</b><b data-es>Ideal para adultos</b><span data-en>A quiet, pet-free home</span><span data-es>Un hogar tranquilo y libre de mascotas</span></div>
+    <div><b>El Pitillal</b><span data-en>Minutes from the Hotel Zone North, shops and services</span><span data-es>A minutos de la Zona Hotelera Norte, comercios y servicios</span></div>
+  </div>
+</div></section>
+
+<section class="cta">
+  <video autoplay muted loop playsinline poster="../bucle-mar.jpg"><source src="../bucle-mar.mp4" type="video/mp4"></video>
+  <div class="wrap">
+    <h2><span data-en>Spend the season in Vallarta</span><span data-es>Pasa la temporada en Vallarta</span></h2>
+    <p data-en>Send us your dates and how long you'd like to stay. We'll reply with availability and the details.</p>
+    <p data-es>Mándanos tus fechas y cuánto tiempo quieres quedarte. Te respondemos con disponibilidad y detalles.</p>
+    <a class="btn" href="https://wa.me/523222739164?text=Hi%21%20I%27m%20interested%20in%20the%20furnished%20house%20in%20El%20Pitillal%2C%20Puerto%20Vallarta%20%28Casa%20Pitillal%29.%20/%20%C2%A1Hola%21%20Me%20interesa%20la%20casa%20amueblada%20en%20El%20Pitillal." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.2 4.2 0 0 0 1.9.1 3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm8.4-18.2A11.8 11.8 0 0 0 1.6 17.8L0 24l6.3-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z"/></svg>WhatsApp +52 322 273 9164</a>
+    <p class="agent">Jesús Zárate</p>
+  </div>
+</section>
+
+<footer>Casa Pitillal · Puerto Vallarta, Jalisco · <span data-en>Photos of the actual house</span><span data-es>Fotos reales de la casa</span></footer>
+<a class="float" href="https://wa.me/523222739164?text=Hi%21%20I%27m%20interested%20in%20the%20furnished%20house%20in%20El%20Pitillal%2C%20Puerto%20Vallarta%20%28Casa%20Pitillal%29.%20/%20%C2%A1Hola%21%20Me%20interesa%20la%20casa%20amueblada%20en%20El%20Pitillal." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.2 4.2 0 0 0 1.9.1 3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm8.4-18.2A11.8 11.8 0 0 0 1.6 17.8L0 24l6.3-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z"/></svg></a>
+
+<div class="lb" id="lb"><button class="x" onclick="lbClose()">×</button><button class="p" onclick="lbGo(-1)">‹</button><img id="lbImg" alt=""><button class="n" onclick="lbGo(1)">›</button></div>
+
+<script>
+function setLang(l){document.body.classList.toggle('es',l==='es');document.documentElement.lang=l;bEN.classList.toggle('on',l==='en');bES.classList.toggle('on',l==='es');try{localStorage.setItem('cp-lang',l)}catch(e){}}
+try{var s=localStorage.getItem('cp-lang');if(s)setLang(s);else if((navigator.language||'').slice(0,2)==='es')setLang('es')}catch(e){}
+var imgs=[].slice.call(document.querySelectorAll('#gal img')),cur=0;
+imgs.forEach(function(im,i){im.parentNode.onclick=function(){cur=i;lbShow()}});
+function lbShow(){lbImg.src=imgs[cur].src;lb.classList.add('on')}
+function lbClose(){lb.classList.remove('on')}
+function lbGo(d){cur=(cur+d+imgs.length)%imgs.length;lbShow()}
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')lbGo(1);if(e.key==='ArrowLeft')lbGo(-1)});
+lb.onclick=function(e){if(e.target===lb)lbClose()};
+</script>
+</body>
+</html>
