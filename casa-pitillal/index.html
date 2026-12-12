@@ -160,10 +160,9 @@ footer{background:var(--tinta);color:rgba(255,255,255,.6);text-align:center;font
     <figure class="m"><img loading="lazy" src="fotos/11-sillon-recamara.jpg" alt="Bedroom armchair"></figure>
     <figure class="s"><img loading="lazy" src="fotos/13-regadera.jpg" alt="Shower"></figure>
     <figure class="s"><img loading="lazy" src="fotos/08-entrada.jpg" alt="Entry"></figure>
-    <figure class="t"><img loading="lazy" src="fotos/14-jardin-palmera.jpg" alt="Garden with palms"></figure>
-    <figure class="w"><img loading="lazy" src="fotos/16-patio-arbol.jpg" alt="Patio"></figure>
-    <figure class="m"><img loading="lazy" src="fotos/15-sendero.jpg" alt="Garden path"></figure>
-    <figure class="m"><img loading="lazy" src="fotos/18-jardin-noche.jpg" alt="Garden at night"></figure>
+    <figure class="s"><img loading="lazy" src="fotos/17-mecedoras.jpg" alt="Rocking chairs"></figure>
+    <figure class="w"><img loading="lazy" src="fotos/14-jardin-palmera.jpg" alt="Garden with palms" style="object-position:center 60%"></figure>
+    <figure class="t"><img loading="lazy" src="fotos/17-mecedoras.jpg" alt="Rocking chairs"></figure>
   </div>
 </div></section>
 
@@ -198,7 +197,7 @@ footer{background:var(--tinta);color:rgba(255,255,255,.6);text-align:center;font
       <div><i>✧</i><p><b data-en>Companion assistance</b><b data-es>Acompañamiento</b><span data-en>Day-to-day support and company.</span><span data-es>Apoyo y compañía en el día a día.</span></p></div>
     </div>
   </div>
-  <img loading="lazy" src="fotos/17-mecedoras.jpg" alt="">
+  <img loading="lazy" src="fotos/14-jardin-palmera.jpg" alt="">
 </div></section>
 
 <section class="terms"><div class="wrap">
@@ -229,6 +228,8 @@ footer{background:var(--tinta);color:rgba(255,255,255,.6);text-align:center;font
 <div class="lb" id="lb"><button class="x" onclick="lbClose()">×</button><button class="p" onclick="lbGo(-1)">‹</button><img id="lbImg" alt=""><button class="n" onclick="lbGo(1)">›</button></div>
 
 <script>
+document.querySelectorAll('video').forEach(function(v){v.muted=true;v.setAttribute('muted','');var p=function(){var r=v.play();if(r&&r.catch)r.catch(function(){})};p();v.addEventListener('canplay',p,{once:true});});
+['touchstart','click','scroll'].forEach(function(e){document.addEventListener(e,function(){document.querySelectorAll('video').forEach(function(v){if(v.paused){var r=v.play();if(r&&r.catch)r.catch(function(){})}})},{once:true,passive:true})});
 function setLang(l){document.body.classList.toggle('es',l==='es');document.documentElement.lang=l;bEN.classList.toggle('on',l==='en');bES.classList.toggle('on',l==='es');try{localStorage.setItem('cp-lang',l)}catch(e){}}
 try{var s=localStorage.getItem('cp-lang');if(s)setLang(s);else if((navigator.language||'').slice(0,2)==='es')setLang('es')}catch(e){}
 var imgs=[].slice.call(document.querySelectorAll('#gal img')),cur=0;
