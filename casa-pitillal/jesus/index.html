@@ -53,7 +53,7 @@ body.es [data-en]{display:none!important}
 .fact{background:var(--palma2);padding:26px 18px;text-align:center}
 .fact b{display:block;font-family:'Fraunces';font-weight:500;font-size:30px;color:var(--amarillo)}
 .fact small{font-size:14px;opacity:.88}
-@media(max-width:520px){.fact:last-child{grid-column:1/-1}}
+@media(max-width:520px){.facts .wrap{grid-template-columns:1fr 1fr}}
 
 section{padding:84px 0}
 .kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--barro);font-weight:700;margin-bottom:12px}
@@ -135,15 +135,16 @@ footer{background:var(--tinta);color:rgba(255,255,255,.6);text-align:center;font
   <div class="fact"><b>2</b><small data-en>Bedrooms</small><small data-es>Recámaras</small></div>
   <div class="fact"><b>2</b><small data-en>Full bathrooms</small><small data-es>Baños completos</small></div>
   <div class="fact"><b>A/C</b><small data-en>Bedrooms &amp; living-dining</small><small data-es>Recámaras y sala-comedor</small></div>
+  <div class="fact"><b>P</b><small data-en>Private garage</small><small data-es>Cochera privada</small></div>
+  <div class="fact"><b>Wi-Fi</b><small data-en>Internet</small><small data-es>Internet</small></div>
   <div class="fact"><b>LG</b><small data-en>Washer &amp; dryer</small><small data-es>Lavadora y secadora</small></div>
-  <div class="fact"><b>✦</b><small data-en>Private gardens</small><small data-es>Jardines privados</small></div>
 </div></div>
 
 <section class="intro"><div class="wrap">
   <p class="kicker" data-en>The house</p><p class="kicker" data-es>La casa</p>
   <h2><span data-en>Bright, quiet and ready to live in</span><span data-es>Luminosa, tranquila y lista para habitar</span></h2>
-  <p data-en>Open-plan kitchen with granite counters and a gas cooktop, colonial arches, solid-wood furniture and built-in closets. Outside, a private garden path with palms, a shaded patio and a corner with rocking chairs — just minutes from the Hotel Zone North.</p>
-  <p data-es>Cocina abierta con cubierta de granito y parrilla de gas, arcos coloniales, muebles de madera y clósets empotrados. Afuera, un sendero de jardín privado con palmeras, un patio con sombra y un rincón con mecedoras, a pocos minutos de la Zona Hotelera Norte.</p>
+  <p data-en>Open-plan kitchen with granite counters and a gas cooktop, colonial arches, solid-wood furniture and built-in closets. Private garage for your car. Outside, a private garden path with palms, a shaded patio and a corner with rocking chairs — just minutes from the Hotel Zone North.</p>
+  <p data-es>Cocina abierta con cubierta de granito y parrilla de gas, arcos coloniales, muebles de madera y clósets empotrados. Cochera privada para tu auto. Afuera, un sendero de jardín privado con palmeras, un patio con sombra y un rincón con mecedoras, a pocos minutos de la Zona Hotelera Norte.</p>
 
   <div class="gal" id="gal">
     <figure class="w"><img loading="lazy" src="../fotos/01-concepto-abierto.jpg" alt="Open-plan kitchen, dining and living"></figure>
@@ -172,13 +173,13 @@ footer{background:var(--tinta);color:rgba(255,255,255,.6);text-align:center;font
   <div class="cards">
     <div class="card">
       <h3><span data-en>Included</span><span data-es>Incluido</span></h3>
-      <ul data-en><li>Fully furnished and equipped house</li><li>Regular garden and plant care</li><li>Cleaning of patios, driveway and entrances</li><li>Upkeep of all outdoor areas</li></ul>
-      <ul data-es><li>Casa amueblada y equipada</li><li>Cuidado periódico de jardín y plantas</li><li>Limpieza de patios, cochera y accesos</li><li>Conservación de todas las áreas exteriores</li></ul>
+      <ul data-en><li>Fully furnished and equipped house</li><li>Bed linens and towels</li><li>Wi-Fi internet</li><li>Private garage for the guest only</li><li>Regular garden and plant care</li><li>Cleaning of patios, driveway and entrances</li><li>Upkeep of all outdoor areas</li></ul>
+      <ul data-es><li>Casa amueblada y equipada</li><li>Blancos: sábanas y toallas</li><li>Internet Wi-Fi</li><li>Cochera privada, solo para el huésped</li><li>Cuidado periódico de jardín y plantas</li><li>Limpieza de patios, cochera y accesos</li><li>Conservación de todas las áreas exteriores</li></ul>
     </div>
     <div class="card b">
       <h3><span data-en>Not included</span><span data-es>No incluido</span></h3>
-      <ul data-en><li>Electricity</li><li>Water</li><li>Gas</li><li>Internet and any other personal service</li></ul>
-      <ul data-es><li>Electricidad</li><li>Agua</li><li>Gas</li><li>Internet y cualquier otro servicio personal</li></ul>
+      <ul data-en><li>Electricity</li><li>Water</li><li>Gas</li><li>Any other personal service</li></ul>
+      <ul data-es><li>Electricidad</li><li>Agua</li><li>Gas</li><li>Cualquier otro servicio personal</li></ul>
       <p class="note" data-en>Utilities are paid by the guest according to their own use.</p><p class="note" data-es>Los servicios los paga el huésped según su propio consumo.</p>
     </div>
   </div>
@@ -206,7 +207,7 @@ footer{background:var(--tinta);color:rgba(255,255,255,.6);text-align:center;font
   <div class="tgrid">
     <div><b>$30,000 MXN</b><span data-en>Monthly rent · first month plus one month security deposit</span><span data-es>Renta mensual · primer mes más un mes de depósito en garantía</span></div>
     <div><b data-en>1 month minimum</b><b data-es>Mínimo 1 mes</b><span data-en>Ideal for seasonal stays, November to March</span><span data-es>Ideal para temporada, de noviembre a marzo</span></div>
-    <div><b data-en>Ideal for adults</b><b data-es>Ideal para adultos</b><span data-en>A quiet, pet-free home</span><span data-es>Un hogar tranquilo y libre de mascotas</span></div>
+    <div><b data-en>Ideal for adults</b><b data-es>Ideal para adultos</b><span data-en>Up to 4 guests · a quiet, pet-free home</span><span data-es>Hasta 4 personas · un hogar tranquilo y libre de mascotas</span></div>
     <div><b>El Pitillal</b><span data-en>Minutes from the Hotel Zone North, shops and services</span><span data-es>A minutos de la Zona Hotelera Norte, comercios y servicios</span></div>
   </div>
 </div></section>
